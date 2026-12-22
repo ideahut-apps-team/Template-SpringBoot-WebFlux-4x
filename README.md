@@ -9,7 +9,7 @@
 |__ideahut-springboot-4x__|<small>(wajib di semua spring boot versi 4)</small>|
 |ideahut-springboot-4.0x.1|__4.0.0 - 4.0.10__|
 |ideahut-springboot-4.1x.1|__4.1.0 - 4.1.3__|
-|ideahut-springboot-4.2x.1|__4.2.0 -__|
+|ideahut-springboot-4.2x.1|__4.2.0 - Terbaru__|
 
 ##
 
@@ -21,7 +21,7 @@
     pom-4.2x.1.xml
     ```
 * Pastikan artifact yang digunakan sesuai dengan versi Spring Boot (lihat tabel artifact di atas).
-* Edit file __pom.xml__ dengan mengubah versi __'spring-boot-starter-parent'__ sesuai dengan versi yang diinginkan.
+* Edit file __pom.xml__ dengan mengubah __'spring-boot-starter-parent'__ sesuai dengan versi yang diinginkan.
     ```xml
     <parent>
 		<groupId>org.springframework.boot</groupId>
